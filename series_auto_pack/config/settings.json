@@ -1,0 +1,10 @@
+{
+  "NOTEBOOK_PATH": "notebooks/5 Hitter Visuals .ipynb",
+  "START_MODE": "season_to_date",
+  "FIXED_START": "2025-03-27",
+  "TIMEZONE": "America/New_York",
+  "EMAIL_SUBJECT": "Series Report \u2014 {{ player.name }} vs {{ opponent }} ({{ today }})",
+  "EMAIL_BODY": "Attached: PDF report for {{ player.name }}. {{ series_info }}",
+  "KEEP_PNGS": false,
+  "DPI": 110
+}
